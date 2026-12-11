@@ -15,12 +15,14 @@ cd "$TMPDIR/lopcha-landing"
 
 # Copy all HTML pages
 echo "📄 Copiando páginas..."
+# ensuro.html ya no se publica: se retira del repo y /ensuro redirige (vercel.json)
+git rm -q --cached ensuro.html 2>/dev/null || true
+rm -f ensuro.html
 cp "$SCRIPT_DIR/index.html" .
 cp "$SCRIPT_DIR/medicare.html" .
 cp "$SCRIPT_DIR/aca.html" .
 cp "$SCRIPT_DIR/vida.html" .
 cp "$SCRIPT_DIR/blog.html" .
-cp "$SCRIPT_DIR/ensuro.html" .
 cp "$SCRIPT_DIR/privacidad.html" .
 cp "$SCRIPT_DIR/terminos.html" .
 cp "$SCRIPT_DIR/vercel.json" .
@@ -70,7 +72,7 @@ echo ""
 
 # Commit and push
 git add -A
-git commit -m "fix: auditoría jul-2026 — compliance CMS/TCPA, páginas legales, imágenes blog, redirects y headers"
+git commit -m "feat: fase 1 dic-2026 — sin AI/Ensuro, formulario de clientes, dominio www, NAP, tildes y llms.txt"
 
 echo ""
 echo "🚀 Pushing a GitHub..."
@@ -79,7 +81,7 @@ git push origin main
 echo ""
 echo "✅ Listo! Vercel está desplegando automáticamente."
 echo "🌐 Revisa en: https://lopcha-landing.vercel.app"
-echo "📄 Nueva página: https://lopcha.com/ensuro"
+echo "↪️  /ensuro redirige al inicio (#agencia)"
 echo ""
 echo "Limpiando carpeta temporal..."
 rm -rf "$TMPDIR"

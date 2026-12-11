@@ -33,7 +33,7 @@ User-agent: meta-externalagent
 Allow: /
 
 # LLM context files
-# llms.txt: https://lopcha.com/llms.txt
-# llms-full.txt: https://lopcha.com/llms-full.txt
+# llms.txt: https://www.lopcha.com/llms.txt
+# llms-full.txt: https://www.lopcha.com/llms-full.txt
 
-Sitemap: https://lopcha.com/sitemap.xml
+Sitemap: https://www.lopcha.com/sitemap.xml

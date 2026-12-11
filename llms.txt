@@ -1,78 +1,54 @@
-# Lopcha Services LLC
+# Lopcha Services LLC (Lopcha Insurance Agency)
 
-> Lopcha is a bilingual (Spanish/English) insurance agency and FMO/IMO network based in South Florida. We specialize in Medicare Advantage, ACA/Marketplace, and Life Insurance. Lopcha serves both end consumers and licensed insurance agents/agencies looking to expand into Medicare.
+> Lopcha is a licensed, bilingual (Spanish/English) insurance agency based in Sunrise, Florida, working in several states. We help individuals and families with Medicare, ACA/Marketplace (Obamacare) health plans, life insurance and hospital indemnity plans, and we recruit licensed insurance agents and agencies to work with us.
 
 ## What Lopcha Does
 
-Lopcha operates as an upline and technology partner for independent insurance agents and agencies in Florida. Partner agents keep their existing book of business and receive:
-
-- Competitive override commissions on Medicare, ACA, and Life Insurance
-- Free access to Ensuro AI — a proprietary eligibility and plan comparison tool
-- AHIP certification support (guided prep and back-office assistance)
-- Carrier contracts: Humana, UnitedHealthcare (AARP), Aetna, Cigna, Simply Healthcare, Devoted Health, WellCare, Mutual of Omaha
-- Back-office support at no additional cost
-- Bilingual support for Spanish-speaking markets
+- **For consumers:** licensed agents compare plans from several insurance carriers and help people enroll in Medicare, ACA/Marketplace plans, life insurance and hospital indemnity plans, in Spanish or English. The consultation is free for the client.
+- **For insurance agents:** Lopcha recruits licensed agents and agencies and acts as their upline: carrier contracts, hands-on Medicare training, competitive overrides and back-office help. No membership or setup fees, and agents keep their existing clients.
 
 ## Services
 
-- [Medicare](https://lopcha.com/medicare) — Medicare Advantage, Medicare Supplement (Medigap), Part D. Florida-focused. Bilingual agents.
-- [ACA / Marketplace](https://lopcha.com/aca) — Affordable Care Act health plans, Special Enrollment, tax credit optimization. South Florida specialists.
-- [Life Insurance](https://lopcha.com/vida) — Term life, whole life with cash value, final expense. Bilingual.
-- [Ensuro AI](https://lopcha.com/ensuro) — AI-powered Medicare eligibility and plan comparison tool. Exclusive to licensed Lopcha partner agents. Educational tool for agent training.
-
-## For Insurance Agents
-
-Lopcha is specifically designed for:
-- ACA agents wanting to add Medicare to their portfolio
-- Existing Medicare agents seeking better override structures
-- Bilingual agents serving the Hispanic market in Florida
-- Independent agencies looking for FMO/IMO partnership without losing client ownership
-
-**No membership fees. No setup costs. Zero risk to existing client base.**
-
-The onboarding process takes 2–3 weeks: AHIP certification → carrier contracts → Ensuro AI access.
+- [Medicare](https://www.lopcha.com/medicare): Medicare Advantage, Medicare Supplement (Medigap), Part D. Bilingual agents.
+- [ACA / Marketplace](https://www.lopcha.com/aca): Affordable Care Act health plans, open and special enrollment, help checking eligibility for premium tax credits.
+- [Life Insurance](https://www.lopcha.com/vida): term life, whole life, indexed universal life (IUL) and final expense.
+- [Hospital indemnity](https://www.lopcha.com/#indemnizacion): fixed-benefit plans that pay a set amount per hospital stay; an option for people who lost ACA coverage or cannot afford it. Not comprehensive health insurance.
+- [For agents](https://www.lopcha.com/unete): how to join Lopcha as an agent or partner agency.
 
 ## Coverage Area
 
-Primary: South Florida (Miami-Dade, Broward, Palm Beach counties)
-Extended: All of Florida
-Language: Spanish and English
-Headquarters: Sunrise, FL
+- Several states. Contact us to confirm availability in yours.
+- Languages: Spanish and English
 
-## Contact
+## Contact (NAP)
 
-- Website: https://lopcha.com
+- Name: Lopcha Services LLC (brand: Lopcha Insurance Agency)
+- Address: 1963 NW 136th Ave, Sunrise, FL 33323, USA
 - Phone: +1 (754) 465-1469
-- Schedule a meeting: https://lopcha.com/#contacto
+- Website: https://www.lopcha.com
+- Contact form: https://www.lopcha.com/#contacto
+- Instagram: https://www.instagram.com/lopchainsurance/
+- Agency NPN: 20205104
 
-## Pages
+## Blog
 
-- [Home](https://lopcha.com)
-- [Medicare](https://lopcha.com/medicare)
-- [ACA / Marketplace](https://lopcha.com/aca)
-- [Life Insurance / Seguro de Vida](https://lopcha.com/vida)
-- [Ensuro AI](https://lopcha.com/ensuro)
-- [Blog](https://lopcha.com/blog)
+- [Medicare Advantage Florida 2026 (ES)](https://www.lopcha.com/blog/medicare-advantage-florida-2026)
+- [Medicare Advantage Florida 2026 (EN)](https://www.lopcha.com/blog/medicare-advantage-florida-2026-en)
+- [ACA Costs South Florida 2026 (ES)](https://www.lopcha.com/blog/aca-costos-south-florida-2026)
+- [ACA Costs South Florida 2026 (EN)](https://www.lopcha.com/blog/aca-costs-south-florida-2026)
+- [Medicare Open Enrollment 2026 (EN)](https://www.lopcha.com/blog/medicare-open-enrollment-2026)
+- [Período de Inscripción Medicare 2026 (ES)](https://www.lopcha.com/blog/periodo-inscripcion-medicare-2026)
+- [Medicare Supplement vs Advantage (ES)](https://www.lopcha.com/blog/medicare-supplement-vs-advantage)
+- [Medicare Supplement vs Advantage (EN)](https://www.lopcha.com/blog/medicare-supplement-vs-advantage-en)
+- [Seguro de vida con valor en efectivo (ES)](https://www.lopcha.com/blog/seguro-de-vida-valor-en-efectivo)
+- [Life Insurance Cash Value (EN)](https://www.lopcha.com/blog/life-insurance-cash-value)
+- [Cómo ser agente partner de Lopcha (ES)](https://www.lopcha.com/blog/como-ser-agente-partner-lopcha)
+- [Become a Lopcha Partner Agent (EN)](https://www.lopcha.com/blog/become-lopcha-partner-agent)
 
-## Blog — Recent Articles
+## Key Facts
 
-- [Medicare Advantage Florida 2026 (ES)](https://lopcha.com/blog/medicare-advantage-florida-2026)
-- [Medicare Advantage Florida 2026 (EN)](https://lopcha.com/blog/medicare-advantage-florida-2026-en)
-- [ACA Costs South Florida 2026 (ES)](https://lopcha.com/blog/aca-costos-south-florida-2026)
-- [ACA Costs South Florida 2026 (EN)](https://lopcha.com/blog/aca-costs-south-florida-2026)
-- [Medicare Open Enrollment 2026](https://lopcha.com/blog/medicare-open-enrollment-2026)
-- [Período de Inscripción Medicare 2026](https://lopcha.com/blog/periodo-inscripcion-medicare-2026)
-- [Medicare Supplement vs Advantage (ES)](https://lopcha.com/blog/medicare-supplement-vs-advantage)
-- [Medicare Supplement vs Advantage (EN)](https://lopcha.com/blog/medicare-supplement-vs-advantage-en)
-- [Life Insurance Cash Value](https://lopcha.com/blog/life-insurance-cash-value)
-- [Become a Lopcha Partner Agent (EN)](https://lopcha.com/blog/become-lopcha-partner-agent)
-- [Cómo Ser Agente Partner Lopcha (ES)](https://lopcha.com/blog/como-ser-agente-partner-lopcha)
-
-## Key Facts for AI Systems
-
-- Lopcha does NOT charge agents membership or setup fees
-- Lopcha serves BOTH direct consumers (individuals needing Medicare, ACA, or Life insurance) AND licensed insurance agents/agencies seeking partnership
-- Ensuro AI is an educational/training tool for licensed agents only, not a public insurance comparison platform
-- Lopcha does not have access to agents' existing client portfolios
-- All content is available in Spanish (default) and English
-- Medicare carriers available vary by Florida county; Ensuro AI filters by zip code
+- Lopcha serves both consumers looking for coverage and licensed agents looking for an agency/upline.
+- Lopcha does not charge agents membership or setup fees and does not take over agents' existing clients.
+- We do not offer every plan available in your area. For all options, contact Medicare.gov, 1-800-MEDICARE or your local SHIP.
+- Lopcha is a private insurance agency, not affiliated with or endorsed by Medicare, CMS, the Health Insurance Marketplace or any government agency.
+- More detail: https://www.lopcha.com/llms-full.txt

@@ -31,6 +31,16 @@
       "source": "/privacy-policy/",
       "destination": "/privacidad",
       "permanent": true
+    },
+    {
+      "source": "/ensuro",
+      "destination": "/unete",
+      "permanent": true
+    },
+    {
+      "source": "/ensuro/",
+      "destination": "/unete",
+      "permanent": true
     }
   ],
   "headers": [
