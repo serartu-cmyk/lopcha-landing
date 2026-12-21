@@ -1,6 +1,6 @@
 # Lopcha Services LLC (Lopcha Insurance Agency)
 
-> Lopcha is a bilingual (Spanish/English) insurance agency serving clients in several U.S. states, with its office in Sunrise, Florida. We help individuals and families with Medicare, ACA/Marketplace (Obamacare) health plans, life insurance, auto insurance and supplemental plans (hospital indemnity, accident, critical illness, dental and vision), and we recruit licensed insurance agents and agencies to work with us.
+> Lopcha is a bilingual (Spanish/English) insurance agency serving clients in 11 U.S. states. We help individuals and families with Medicare, ACA/Marketplace (Obamacare) health plans, life insurance, auto insurance and supplemental plans (hospital indemnity, accident, critical illness, dental and vision), and we recruit licensed insurance agents and agencies to work with us.
 
 ## What Lopcha Does
 
@@ -23,7 +23,8 @@
 
 ## Coverage Area
 
-- Several states. Contact us to confirm availability in yours.
+- Medicare, ACA/Obamacare and life insurance: Arizona, Florida, Georgia, Illinois, Indiana, Maryland, New Jersey, North Carolina, South Carolina, Tennessee and Texas.
+- Auto insurance: Florida only.
 - Languages: Spanish and English
 
 ## Contact (NAP)
