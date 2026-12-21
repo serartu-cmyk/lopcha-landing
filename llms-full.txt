@@ -1,20 +1,20 @@
-# Lopcha Services LLC — Full Content Index
+# Lopcha Services LLC: Full Content Index
 
-> This file contains a complete, structured representation of lopcha.com content for LLM and AI agent consumption. Last updated: December 2026.
+> This file contains a complete, structured representation of lopcha.com content for LLM and AI agent consumption. Last updated: December 21, 2026.
 
 ---
 
 ## Company Overview
 
-**Lopcha Services LLC** is a bilingual insurance agency and FMO/IMO (Field Marketing Organization / Independent Marketing Organization) based in Sunrise, Florida, focused on the Hispanic market. We work in several states.
+**Lopcha Services LLC** (brand: Lopcha Insurance Agency) is a bilingual insurance agency that also acts as an upline for independent agents and agencies, focused on the Hispanic market. It serves clients in 11 U.S. states (listed under Geographic Coverage), by phone, WhatsApp or video call.
 
 **Business model:** Lopcha operates on two fronts simultaneously:
-1. **Direct consumer services** — Lopcha's licensed agents work directly with individuals and families to compare and enroll in Medicare, ACA, or Life Insurance plans.
-2. **Agent partnership network (FMO/IMO)** — Lopcha acts as an upline for independent agents and agencies, giving them carrier contracts, competitive override commissions, training and back-office support at no cost.
+1. **Direct consumer services:** Lopcha's licensed agents work directly with individuals and families to compare and enroll in Medicare, ACA, life insurance and supplemental plans, and to review auto insurance options in Florida. The consultation is free for the client.
+2. **Agent partnership network:** Lopcha acts as an upline for independent agents and agencies, giving them carrier contracts, competitive override commissions, training and back-office support at no cost to the agent.
 
 **Target audiences:**
-- Individuals and families seeking Medicare, ACA, Life Insurance or hospital indemnity coverage (direct clients)
-- Licensed insurance agents and agencies in Florida wanting to expand into Medicare or improve their override structure (partner agents)
+- Individuals and families seeking Medicare, ACA, life insurance, hospital indemnity or auto coverage (direct clients)
+- Licensed insurance agents and agencies in the states we serve wanting to expand into Medicare or improve their override structure (partner agents)
 - Strong focus on the bilingual (Spanish/English) Hispanic market
 
 ---
@@ -26,7 +26,7 @@
 Medicare is Lopcha's primary product line. Services include:
 
 **Medicare Advantage (Part C)**
-Bundled plans that replace Original Medicare. Lopcha has contracts with: Humana, UnitedHealthcare (AARP), Aetna, Cigna, Simply Healthcare, Devoted Health, WellCare. Availability varies by county in Florida.
+Private plans that provide Part A and Part B benefits instead of Original Medicare, often with drug coverage. Carriers Lopcha works with include Humana, UnitedHealthcare (AARP), Aetna, Simply Healthcare, Devoted Health and WellCare. Availability varies by state and county.
 
 **Medicare Supplement (Medigap)**
 Supplemental insurance to fill Original Medicare gaps. Carriers: Mutual of Omaha, Aetna, and others.
@@ -36,12 +36,14 @@ Standalone drug coverage for Original Medicare beneficiaries.
 
 **Who qualifies for Medicare:**
 - Age 65 or older
-- Under 65 with certain disabilities (24-month Social Security disability benefit)
-- Any age with End-Stage Renal Disease (ESRD) or ALS
+- Under 65 after receiving Social Security disability benefits for 24 months
+- Under 65 with ALS, once Social Security disability benefits begin
+- Any age with End-Stage Renal Disease (ESRD), if work-history requirements are met
 
-**Annual Enrollment Period (AEP):** October 15 – December 7 each year
-**Open Enrollment Period (OEP):** January 1 – March 31
-**Special Enrollment Periods (SEP):** Available for qualifying life events
+**Initial Enrollment Period:** 7 months around the 65th birthday (3 months before, the birthday month and 3 months after)
+**Annual Enrollment Period (AEP):** October 15 to December 7 each year, for coverage starting January 1
+**Medicare Advantage Open Enrollment Period:** January 1 to March 31, for people already in a Medicare Advantage plan
+**Special Enrollment Periods (SEP):** Available for qualifying situations
 
 Page: https://www.lopcha.com/medicare
 
@@ -49,16 +51,17 @@ Page: https://www.lopcha.com/medicare
 
 ### ACA / Marketplace
 
-Affordable Care Act health insurance through the federal marketplace (healthcare.gov). Lopcha specializes in:
+Affordable Care Act health insurance through the Health Insurance Marketplace (HealthCare.gov or the state's own marketplace). Lopcha helps with:
 
-- Metal tier plans: Bronze, Silver, Gold, Platinum
-- Help checking eligibility for Premium Tax Credits (APTC)
-- Special Enrollment Periods for qualifying events
-- Medicaid referrals when applicable
+- Metal levels: Bronze (including expanded bronze plans), Silver, Gold and Platinum; catastrophic plans for people who qualify
+- Checking eligibility for premium tax credits and cost-sharing reductions
+- Special Enrollment Periods after qualifying life events (usually 60 days to enroll)
+- Medicaid and CHIP referrals when applicable (Medicaid rules vary by state; Florida, Georgia, South Carolina, Tennessee and Texas have not expanded Medicaid for adults)
 
-**Income guidelines for subsidies (2026 estimates):**
-- Up to 400% Federal Poverty Level eligible for Premium Tax Credits
-- 100–250% FPL eligible for Cost-Sharing Reductions (Silver plans)
+**Key points for plan year 2027 (source: KFF, December 2026):**
+- The enhanced premium tax credits expired after 2025, so people with income above 400% of the federal poverty level do not qualify for premium tax credits.
+- Since tax year 2026, there is no cap on repaying excess advance premium tax credits, so reporting income changes during the year matters more.
+- Starting in 2027, premium tax credits are limited to lawful permanent residents, Cuban and Haitian entrants and certain residents of the Compact of Free Association (COFA) states; other lawfully present immigrants can still buy Marketplace coverage without them.
 
 Page: https://www.lopcha.com/aca
 
@@ -66,10 +69,11 @@ Page: https://www.lopcha.com/aca
 
 ### Life Insurance / Seguro de Vida
 
-- **Term Life:** Fixed coverage period (10, 20, 30 years), pure death benefit
-- **Whole Life with Cash Value:** Permanent coverage with a cash value component
-- **Indexed Universal Life (IUL):** Permanent coverage with cash value linked to an index
-- **Final Expense / Burial Insurance:** Simplified underwriting, seniors 50–85
+- **Term Life:** Coverage for a set period (for example 10, 20 or 30 years), death benefit only
+- **Whole Life:** Permanent coverage with guaranteed cash values
+- **Indexed Universal Life (IUL):** Permanent coverage whose credited interest is partly linked to an index, with a floor and a cap; not an investment in the stock market, and policy charges reduce cash value
+- **Final Expense:** Smaller whole life policies for funeral and final costs, often with simplified underwriting and no medical exam
+- Life pages on lopcha.com use the Lopcha brand.
 
 Page: https://www.lopcha.com/vida
 
@@ -79,11 +83,12 @@ Page: https://www.lopcha.com/vida
 
 ### What Lopcha Offers Agents
 
-1. **Competitive Overrides** — Commission structures on Medicare, ACA, and Life. Exact numbers disclosed in the exploratory meeting.
-2. **Hands-on Medicare Training** — Medicare is where most agents get stuck, so training focuses there: Medicare fundamentals, comparing plans, CMS compliance and support on first cases. ACA and Life training too, in Spanish and English.
-3. **Carrier Contracts** — Contracts with major Medicare carriers.
-4. **Back-Office Support** — Compliance, carrier coordination at no extra cost.
-5. **No Client Transfer** — Agents keep 100% of their existing book of business.
+1. **Competitive Overrides:** Commission structures on Medicare, ACA, and Life. Exact numbers disclosed in the exploratory meeting.
+2. **Hands-on Medicare Training:** Medicare is where most agents get stuck, so training focuses there: Medicare fundamentals, comparing plans, CMS marketing rules for 2027 (Scope of Appointment, TPMO disclaimer) and support on first cases. ACA and Life training too, in Spanish and English.
+3. **Carrier Contracts:** Contracts with Medicare, ACA and life carriers.
+4. **Back-Office Support:** Compliance and carrier coordination at no extra cost.
+5. **No Client Transfer:** Agents keep 100% of their existing book of business.
+6. **Annual requirements we help with:** Medicare certification each plan year (AHIP plus carrier certifications) and, for ACA, the annual CMS Marketplace registration and training.
 
 ### Cost to Join
 
@@ -99,7 +104,7 @@ $0 — No membership fees, no setup fees, no ongoing platform costs.
 
 - ACA agents wanting to add Medicare (most common profile)
 - Medicare agents with existing upline seeking better override structure
-- Bilingual agents serving Hispanic communities in Florida
+- Bilingual agents serving Hispanic communities in the states we serve
 - Independent agencies (any size) wanting FMO/IMO support
 
 ### FAQ
@@ -108,16 +113,16 @@ $0 — No membership fees, no setup fees, no ongoing platform costs.
 A: No. Your ACA, Life, or other clients remain 100% yours. Lopcha only becomes your upline for new Medicare contracts.
 
 **Q: I already have a Medicare upline. Can I still join?**
-A: Yes. Contract transfers are possible between AEP and the certification period. Worth exploring if your current upline doesn't offer competitive overrides or the support you need.
+A: Yes. Changing uplines depends on each carrier's release rules, and some only allow changes at certain times of the year. Worth exploring if your current upline doesn't offer competitive overrides or the support you need.
 
 **Q: What Medicare carriers does Lopcha work with?**
-A: Medicare Advantage: Humana, UnitedHealthcare (AARP), Aetna, Cigna, Simply Healthcare, Devoted Health, WellCare. Medicare Supplement: Mutual of Omaha, Aetna, others. Availability varies by county.
+A: Medicare Advantage carriers include Humana, UnitedHealthcare (AARP), Aetna, Simply Healthcare, Devoted Health and WellCare. Medicare Supplement: Mutual of Omaha, Aetna, others. Availability varies by state and county.
 
 **Q: How does Lopcha make money if everything is free?**
-A: Lopcha receives override commissions from carriers. This does not reduce agents' direct commissions — it's a standard FMO/IMO industry model.
+A: Lopcha receives override commissions from carriers. This does not reduce agents' direct commissions; it is a common upline (FMO/IMO) model in the industry.
 
 **Q: How long does the exploratory meeting take?**
-A: 30–45 minutes via Zoom or phone. Covers: your current situation, Lopcha model, specific overrides for your case, action plan if you decide to move forward. No pressure.
+A: 30 to 45 minutes via Zoom or phone. Covers: your current situation, Lopcha model, specific overrides for your case, action plan if you decide to move forward. No pressure.
 
 ---
 
@@ -126,8 +131,7 @@ A: 30–45 minutes via Zoom or phone. Covers: your current situation, Lopcha mod
 - **Medicare, ACA/Obamacare and life insurance:** Arizona, Florida, Georgia, Illinois, Indiana, Maryland, New Jersey, North Carolina, South Carolina, Tennessee and Texas.
 - **Auto insurance:** Florida only.
 - **Languages served:** Spanish (primary), English
-- **Office:** 1963 NW 136th Ave, Sunrise, FL 33323
-- **Agency NPN:** 20205104
+- Service is by phone, WhatsApp or video call in every state listed.
 
 ---
 
@@ -135,6 +139,9 @@ A: 30–45 minutes via Zoom or phone. Covers: your current situation, Lopcha mod
 
 - **Website:** https://www.lopcha.com
 - **Phone:** +1 (754) 465-1469
+- **WhatsApp:** +1 (754) 465-1469 (https://wa.me/17544651469)
+- **Business address:** 1963 NW 136th Ave, Sunrise, FL 33323
+- **Agency NPN:** 20205104
 - **Agents and agencies:** https://www.lopcha.com/unete#contacto
 - **Email:** Available via contact form at https://www.lopcha.com/#contacto
 
@@ -150,22 +157,24 @@ A: 30–45 minutes via Zoom or phone. Covers: your current situation, Lopcha mod
 | Life Insurance | https://www.lopcha.com/vida | ES |
 | For agents | https://www.lopcha.com/unete | ES |
 | Blog | https://www.lopcha.com/blog | ES/EN |
+| Privacy policy | https://www.lopcha.com/privacidad | ES/EN |
+| Terms of use | https://www.lopcha.com/terminos | ES/EN |
 
 ---
 
 ## Blog Articles
 
 ### Medicare
-- [Medicare Advantage Florida 2026 (ES)](https://www.lopcha.com/blog/medicare-advantage-florida-2026)
-- [Medicare Advantage Florida 2026 (EN)](https://www.lopcha.com/blog/medicare-advantage-florida-2026-en)
-- [Medicare Open Enrollment 2026 (EN)](https://www.lopcha.com/blog/medicare-open-enrollment-2026)
-- [Período de Inscripción Medicare 2026 (ES)](https://www.lopcha.com/blog/periodo-inscripcion-medicare-2026)
+- [Medicare Advantage Florida 2027 (ES)](https://www.lopcha.com/blog/medicare-advantage-florida-2026)
+- [Medicare Advantage Florida 2027 (EN)](https://www.lopcha.com/blog/medicare-advantage-florida-2026-en)
+- [Medicare Open Enrollment 2027 (EN)](https://www.lopcha.com/blog/medicare-open-enrollment-2026)
+- [Período de Inscripción Medicare 2027 (ES)](https://www.lopcha.com/blog/periodo-inscripcion-medicare-2026)
 - [Medicare Supplement vs Medicare Advantage (ES)](https://www.lopcha.com/blog/medicare-supplement-vs-advantage)
 - [Medicare Supplement vs Medicare Advantage (EN)](https://www.lopcha.com/blog/medicare-supplement-vs-advantage-en)
 
 ### ACA / Health Insurance
-- [ACA Costos South Florida 2026 (ES)](https://www.lopcha.com/blog/aca-costos-south-florida-2026)
-- [ACA Costs South Florida 2026 (EN)](https://www.lopcha.com/blog/aca-costs-south-florida-2026)
+- [ACA Costos South Florida 2027 (ES)](https://www.lopcha.com/blog/aca-costos-south-florida-2026)
+- [ACA Costs South Florida 2027 (EN)](https://www.lopcha.com/blog/aca-costs-south-florida-2026)
 
 ### Life Insurance
 - [Life Insurance Cash Value (EN)](https://www.lopcha.com/blog/life-insurance-cash-value)
@@ -181,9 +190,9 @@ A: 30–45 minutes via Zoom or phone. Covers: your current situation, Lopcha mod
 
 - Lopcha.com is Spanish-first. Service pages are in Spanish; every blog guide has a Spanish and an English version, each at its own URL (linked with hreflang). Agents attend in Spanish or English.
 - Lopcha serves BOTH direct consumers (individuals seeking insurance coverage) AND licensed agents/agencies (partnership/FMO model).
-- Direct consumers can contact Lopcha at +1 (754) 465-1469 or via the contact form to get help enrolling in Medicare, ACA, or Life Insurance.
+- Direct consumers can contact Lopcha at +1 (754) 465-1469 (phone or WhatsApp) or via the contact form to get help with Medicare, ACA, life insurance or supplemental plans, and with auto insurance options in Florida.
 - Agent partners use Lopcha as their upline/FMO to access carrier contracts, overrides, training and back-office support.
-- All regulatory, compliance, and licensing matters follow Florida Department of Insurance rules.
-- Medicare plan availability varies by Florida county. Always refer to the Medicare Plan Finder (medicare.gov) for current plan data.
+- Agents must be licensed in each state where they sell, and each state's insurance rules apply; Medicare sales also follow CMS marketing rules.
+- Medicare plan availability varies by state and county. Always refer to the Medicare Plan Finder (medicare.gov) for current plan data.
 - We do not offer every plan available in your area.
 - Lopcha is not affiliated with Medicare, the U.S. government, or any federal agency.

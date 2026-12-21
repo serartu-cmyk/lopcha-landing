@@ -5,16 +5,16 @@
 ## What Lopcha Does
 
 - **For consumers:** licensed agents compare plans from several insurance carriers and help people enroll in Medicare, ACA/Marketplace plans, life insurance and hospital indemnity plans, in Spanish or English. The consultation is free for the client.
-- **For insurance agents:** Lopcha recruits licensed agents and agencies and acts as their upline: carrier contracts, hands-on Medicare training, competitive overrides and back-office help. No membership or setup fees, and agents keep their existing clients.
+- **For insurance agents:** Lopcha recruits licensed agents and agencies and acts as their upline: carrier contracts, hands-on Medicare training (including CMS marketing rules for 2027), competitive overrides and back-office help. No membership or setup fees, and agents keep their existing clients.
 
 ## Services
 
 - [Medicare](https://www.lopcha.com/medicare): Medicare Advantage, Medicare Supplement (Medigap), Part D. Bilingual agents.
 - [ACA / Marketplace](https://www.lopcha.com/aca): Affordable Care Act health plans, open and special enrollment, help checking eligibility for premium tax credits.
-- [Life Insurance](https://www.lopcha.com/vida): term life, whole life, indexed universal life (IUL) and final expense.
+- [Life Insurance](https://www.lopcha.com/vida): term life, whole life, indexed universal life (IUL) and final expense, under the Lopcha brand.
 - Auto insurance: we review your current auto policy and help you find options, at no cost and with no obligation.
-- [Options if you lost ACA coverage](https://www.lopcha.com/#sin-aca): special enrollment check, Medicaid/CHIP, hospital indemnity, accident and critical illness, dental and vision, short-term medical. None of the supplemental plans is comprehensive health insurance.
-- [Hospital indemnity](https://www.lopcha.com/#sin-aca): fixed-benefit plans that pay a set amount per hospital stay; an option for people who lost ACA coverage or cannot afford it. Not comprehensive health insurance.
+- [Options if you lost ACA coverage](https://www.lopcha.com/#sin-aca): special enrollment check (usually 60 days after a qualifying event), Medicaid/CHIP (rules vary by state), hospital indemnity, accident and critical illness, dental and vision, short-term medical. None of the supplemental plans is comprehensive health insurance.
+- [Hospital indemnity](https://www.lopcha.com/#sin-aca): fixed-benefit plans that pay a set amount per day or per hospital stay; an option for people who lost ACA coverage or cannot afford it. Not comprehensive health insurance.
 - [For agents](https://www.lopcha.com/unete): how to join Lopcha as an agent or partner agency.
 
 ## People
@@ -43,20 +43,20 @@
 All guides: [Blog index](https://www.lopcha.com/blog). Each Spanish guide has an English version.
 
 ### Medicare
-- [Medicare Advantage en 2026: Guía completa para Florida (ES)](https://www.lopcha.com/blog/medicare-advantage-florida-2026): Medicare Advantage en Florida 2026: 611 planes, costos, nuevas drogas negociadas y beneficios. Guía para Miami, Hialeah y Doral.
-- [Medicare Advantage in 2026: Complete Guide for Florida (EN)](https://www.lopcha.com/blog/medicare-advantage-florida-2026-en): Medicare Advantage in Florida 2026: 611 plans in Miami, Hialeah and Doral, costs, extra benefits and how to choose the right one.
-- [Período de Inscripción Abierta Medicare 2026: fechas y pasos (ES)](https://www.lopcha.com/blog/periodo-inscripcion-medicare-2026): Fechas clave del AEP y OEP de Medicare 2026. Todo sobre los períodos de inscripción abierta: qué cambios puedes hacer, cuándo y cómo prepararte.
-- [Medicare Open Enrollment 2026: Key Dates & Steps (EN)](https://www.lopcha.com/blog/medicare-open-enrollment-2026): Key dates for Medicare AEP and OEP 2026. Everything about open enrollment periods: what changes you can make, when, and how to prepare.
-- [Medicare Supplement vs Medicare Advantage: ¿Cuál elegir? (ES)](https://www.lopcha.com/blog/medicare-supplement-vs-advantage): Diferencias entre Medicare Supplement (Medigap) y Medicare Advantage en Florida. Cuál conviene más según tu salud, presupuesto y preferencias.
-- [Medicare Supplement vs Medicare Advantage: Which is Right for You? (EN)](https://www.lopcha.com/blog/medicare-supplement-vs-advantage-en): Differences between Medicare Supplement (Medigap) and Medicare Advantage in Florida, and which fits your health, budget and preferences.
+- [Medicare Advantage en 2027: Guía completa para Florida (ES)](https://www.lopcha.com/blog/medicare-advantage-florida-2026): Medicare Advantage en Florida 2027: 560 planes según CMS, costos oficiales, 15 medicamentos más con precio negociado y cómo elegir. Guía para Miami, Hialeah y Doral.
+- [Medicare Advantage in 2027: Complete Guide for Florida (EN)](https://www.lopcha.com/blog/medicare-advantage-florida-2026-en): Medicare Advantage in Florida 2027: 560 plans per CMS, official costs, 15 more negotiated-price drugs and how to choose. A guide for Miami, Hialeah and Doral.
+- [Período de Inscripción Abierta Medicare 2027: fechas y pasos (ES)](https://www.lopcha.com/blog/periodo-inscripcion-medicare-2026): Fechas de inscripción de Medicare en 2027: el período de Medicare Advantage del 1 de enero al 31 de marzo, la inscripción inicial, el período general, los períodos especiales y el próximo período anual.
+- [Medicare Open Enrollment 2027: Key Dates & Steps (EN)](https://www.lopcha.com/blog/medicare-open-enrollment-2026): Medicare enrollment dates for 2027: the Medicare Advantage Open Enrollment Period (January 1 to March 31), Initial Enrollment, General Enrollment, Special Enrollment Periods and the next annual period.
+- [Medicare Supplement vs Medicare Advantage: ¿Cuál elegir? (ES)](https://www.lopcha.com/blog/medicare-supplement-vs-advantage): Diferencias entre Medicare Supplement (Medigap) y Medicare Advantage con las cifras oficiales de 2027. Cuál conviene más según tu salud, presupuesto y preferencias.
+- [Medicare Supplement vs Medicare Advantage: Which is Right for You? (EN)](https://www.lopcha.com/blog/medicare-supplement-vs-advantage-en): Differences between Medicare Supplement (Medigap) and Medicare Advantage with official 2027 figures, and which fits your health, budget and preferences.
 
 ### ACA / Obamacare
-- [¿Cuánto cuesta el seguro ACA en South Florida en 2026? (ES)](https://www.lopcha.com/blog/aca-costos-south-florida-2026): ¿Cuánto cuesta el seguro ACA en South Florida en 2026? Subsidios reducidos, el 'subsidy cliff' y planes asequibles en Miami-Dade y Broward.
-- [How Much Does ACA Health Insurance Cost in South Florida in 2026? (EN)](https://www.lopcha.com/blog/aca-costs-south-florida-2026): How much does ACA health insurance cost in South Florida in 2026? Subsidies, income ranges, rate increases and real costs in Miami-Dade and Broward.
+- [¿Cuánto cuesta el seguro ACA en South Florida en 2027? (ES)](https://www.lopcha.com/blog/aca-costos-south-florida-2026): Obamacare 2027 en South Florida: primas aprobadas por la OIR, el límite de 400% para el subsidio, el máximo de bolsillo y las fechas de inscripción en Miami-Dade, Broward y Palm Beach.
+- [How Much Does ACA Health Insurance Cost in South Florida in 2027? (EN)](https://www.lopcha.com/blog/aca-costs-south-florida-2026): Obamacare 2027 in South Florida: premiums approved by Florida OIR, the 400% subsidy limit, the out-of-pocket maximum and enrollment dates in Miami-Dade, Broward and Palm Beach.
 
 ### Life insurance
-- [Seguro de Vida con valor en efectivo: ¿qué es y cómo funciona? (ES)](https://www.lopcha.com/blog/seguro-de-vida-valor-en-efectivo): ¿Qué es el valor en efectivo de un seguro de vida? Cómo funciona, cómo acceder a él y por qué es una herramienta financiera para tu familia.
-- [Life Insurance with Cash Value: What Is It and How Does It Work? (EN)](https://www.lopcha.com/blog/life-insurance-cash-value): What is cash value life insurance? How it works, how to access it and why it can be a powerful financial tool for your family.
+- [Seguro de Vida con valor en efectivo: ¿qué es y cómo funciona? (ES)](https://www.lopcha.com/blog/seguro-de-vida-valor-en-efectivo): ¿Qué es el valor en efectivo de un seguro de vida? Cómo funciona, cómo acceder a él, qué impuestos aplican y cuándo tiene sentido para tu familia.
+- [Life Insurance with Cash Value: What Is It and How Does It Work? (EN)](https://www.lopcha.com/blog/life-insurance-cash-value): What is cash value life insurance? How it works, how to access it, how it is taxed and when it makes sense for your family.
 
 ### For agents
 - [Cómo convertirte en Agencia Partner de Lopcha en South Florida (ES)](https://www.lopcha.com/blog/como-ser-agente-partner-lopcha): Cómo convertirte en Agencia Partner de Lopcha en South Florida: contratos con aseguradoras, overrides competitivos, capacitación y soporte.
