@@ -269,6 +269,8 @@ svg.i{width:20px;height:20px;flex:none}
 .nav nav a:hover{color:#fff}
 .nav-call{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:700}
 .nav-call:hover{color:var(--coral)}
+.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;font:inherit;font-size:15px;font-weight:600;border-radius:6px;padding:7px 14px;cursor:pointer}
+.menu-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
 
 /* family strip under the header, 5:1 */
 .strip{margin:0;background:var(--navy)}
@@ -431,7 +433,12 @@ footer .legal{border-top:1px solid rgba(255,255,255,.14);padding-top:24px;font-s
   .opt.feat{grid-column:span 2}
   .steps{grid-template-columns:1fr 1fr}
   footer .cols{grid-template-columns:1fr 1fr}
-  .nav nav{display:none}.nav-call{margin-left:auto}
+  .nav .wrap{gap:14px}
+  .menu-btn{display:block}
+  .nav-call{margin-left:auto}
+  .nav nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:6px 24px 18px;margin:0;border-top:1px solid rgba(255,255,255,.12)}
+  .nav nav.open{display:flex}
+  .nav nav a{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:17px}
 }
 @media(max-width:600px){
   .wrap{padding:0 18px}
@@ -458,7 +465,8 @@ footer .legal{border-top:1px solid rgba(255,255,255,.14);padding-top:24px;font-s
 <header class="nav">
   <div class="wrap">
     <a href="/" class="wordmark" aria-label="Lopcha, inicio">L<i>o</i>pcha</a>
-    <nav aria-label="Principal"><a href="#servicios">Seguros</a><a href="#sin-aca">Non-ACA</a><a href="#consejos">Consejos</a><!-- RESEÑAS: activar cuando haya 3 reseñas reales de Google --><!-- <a href="#resenas">Reseñas</a> --><a href="#agentes">Agentes</a></nav>
+    <nav aria-label="Principal" id="menu-principal"><a href="#servicios">Seguros</a><a href="#sin-aca">Non-ACA</a><a href="#consejos">Consejos</a><!-- RESEÑAS: activar cuando haya 3 reseñas reales de Google --><!-- <a href="#resenas">Reseñas</a> --><a href="#agentes">Agentes</a></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
     <a class="nav-call" href="tel:+17544651469" aria-label="Llamar al (754) 465-1469"><svg class="i" aria-hidden="true"><use href="#phone"/></svg><span>(754) 465-1469</span></a>
   </div>
 </header>
@@ -689,6 +697,16 @@ footer .legal{border-top:1px solid rgba(255,255,255,.14);padding-top:24px;font-s
     else{btn.disabled=false;btn.textContent='Error, intenta de nuevo'}
   });
 }
+</script>
+<script>
+(function(){
+  var b=document.querySelector('.menu-btn'),n=document.getElementById('menu-principal');
+  if(!b||!n)return;
+  function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Cerrar':'Menú';}
+  b.addEventListener('click',function(){set(!n.classList.contains('open'));});
+  n.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){set(false);b.focus();}});
+})();
 </script>
 </body>
 </html>
