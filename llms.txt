@@ -1,6 +1,6 @@
 # Lopcha Services LLC (Lopcha Insurance Agency)
 
-> Lopcha is a licensed, bilingual (Spanish/English) insurance agency based in Sunrise, Florida, working in several states. We help individuals and families with Medicare, ACA/Marketplace (Obamacare) health plans, life insurance and hospital indemnity plans, and we recruit licensed insurance agents and agencies to work with us.
+> Lopcha is a bilingual (Spanish/English) insurance agency serving clients in several U.S. states, with its office in Sunrise, Florida. We help individuals and families with Medicare, ACA/Marketplace (Obamacare) health plans, life insurance, auto insurance and supplemental plans (hospital indemnity, accident, critical illness, dental and vision), and we recruit licensed insurance agents and agencies to work with us.
 
 ## What Lopcha Does
 
@@ -12,8 +12,14 @@
 - [Medicare](https://www.lopcha.com/medicare): Medicare Advantage, Medicare Supplement (Medigap), Part D. Bilingual agents.
 - [ACA / Marketplace](https://www.lopcha.com/aca): Affordable Care Act health plans, open and special enrollment, help checking eligibility for premium tax credits.
 - [Life Insurance](https://www.lopcha.com/vida): term life, whole life, indexed universal life (IUL) and final expense.
-- [Hospital indemnity](https://www.lopcha.com/#indemnizacion): fixed-benefit plans that pay a set amount per hospital stay; an option for people who lost ACA coverage or cannot afford it. Not comprehensive health insurance.
+- Auto insurance: we review your current auto policy and help you find options, at no cost and with no obligation.
+- [Options if you lost ACA coverage](https://www.lopcha.com/#sin-aca): special enrollment check, Medicaid/CHIP, hospital indemnity, accident and critical illness, dental and vision, short-term medical. None of the supplemental plans is comprehensive health insurance.
+- [Hospital indemnity](https://www.lopcha.com/#sin-aca): fixed-benefit plans that pay a set amount per hospital stay; an option for people who lost ACA coverage or cannot afford it. Not comprehensive health insurance.
 - [For agents](https://www.lopcha.com/unete): how to join Lopcha as an agent or partner agency.
+
+## People
+
+- Daniela Chacin, Medicare Specialist (Spanish and English).
 
 ## Coverage Area
 
