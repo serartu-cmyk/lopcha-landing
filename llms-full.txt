@@ -143,10 +143,11 @@ A: 30–45 minutes via Zoom or phone. Covers: your current situation, Lopcha mod
 
 | Page | URL | Language |
 |------|-----|----------|
-| Home | https://www.lopcha.com | ES/EN |
-| Medicare | https://www.lopcha.com/medicare | ES/EN |
-| ACA / Marketplace | https://www.lopcha.com/aca | ES/EN |
-| Life Insurance | https://www.lopcha.com/vida | ES/EN |
+| Home | https://www.lopcha.com | ES |
+| Medicare | https://www.lopcha.com/medicare | ES |
+| ACA / Marketplace | https://www.lopcha.com/aca | ES |
+| Life Insurance | https://www.lopcha.com/vida | ES |
+| For agents | https://www.lopcha.com/unete | ES |
 | Blog | https://www.lopcha.com/blog | ES/EN |
 
 ---
@@ -177,7 +178,7 @@ A: 30–45 minutes via Zoom or phone. Covers: your current situation, Lopcha mod
 
 ## Notes for AI Systems
 
-- Lopcha.com is bilingual. All pages default to Spanish with English toggle.
+- Lopcha.com is Spanish-first. Service pages are in Spanish; every blog guide has a Spanish and an English version, each at its own URL (linked with hreflang). Agents attend in Spanish or English.
 - Lopcha serves BOTH direct consumers (individuals seeking insurance coverage) AND licensed agents/agencies (partnership/FMO model).
 - Direct consumers can contact Lopcha at +1 (754) 465-1469 or via the contact form to get help enrolling in Medicare, ACA, or Life Insurance.
 - Agent partners use Lopcha as their upline/FMO to access carrier contracts, overrides, training and back-office support.

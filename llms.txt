@@ -39,18 +39,27 @@
 
 ## Blog
 
-- [Medicare Advantage Florida 2026 (ES)](https://www.lopcha.com/blog/medicare-advantage-florida-2026)
-- [Medicare Advantage Florida 2026 (EN)](https://www.lopcha.com/blog/medicare-advantage-florida-2026-en)
-- [ACA Costs South Florida 2026 (ES)](https://www.lopcha.com/blog/aca-costos-south-florida-2026)
-- [ACA Costs South Florida 2026 (EN)](https://www.lopcha.com/blog/aca-costs-south-florida-2026)
-- [Medicare Open Enrollment 2026 (EN)](https://www.lopcha.com/blog/medicare-open-enrollment-2026)
-- [Período de Inscripción Medicare 2026 (ES)](https://www.lopcha.com/blog/periodo-inscripcion-medicare-2026)
-- [Medicare Supplement vs Advantage (ES)](https://www.lopcha.com/blog/medicare-supplement-vs-advantage)
-- [Medicare Supplement vs Advantage (EN)](https://www.lopcha.com/blog/medicare-supplement-vs-advantage-en)
-- [Seguro de vida con valor en efectivo (ES)](https://www.lopcha.com/blog/seguro-de-vida-valor-en-efectivo)
-- [Life Insurance Cash Value (EN)](https://www.lopcha.com/blog/life-insurance-cash-value)
-- [Cómo ser agente partner de Lopcha (ES)](https://www.lopcha.com/blog/como-ser-agente-partner-lopcha)
-- [Become a Lopcha Partner Agent (EN)](https://www.lopcha.com/blog/become-lopcha-partner-agent)
+All guides: [Blog index](https://www.lopcha.com/blog). Each Spanish guide has an English version.
+
+### Medicare
+- [Medicare Advantage en 2026: Guía completa para Florida (ES)](https://www.lopcha.com/blog/medicare-advantage-florida-2026): Medicare Advantage en Florida 2026: 611 planes, costos, nuevas drogas negociadas y beneficios. Guía para Miami, Hialeah y Doral.
+- [Medicare Advantage in 2026: Complete Guide for Florida (EN)](https://www.lopcha.com/blog/medicare-advantage-florida-2026-en): Medicare Advantage in Florida 2026: 611 plans in Miami, Hialeah and Doral, costs, extra benefits and how to choose the right one.
+- [Período de Inscripción Abierta Medicare 2026: fechas y pasos (ES)](https://www.lopcha.com/blog/periodo-inscripcion-medicare-2026): Fechas clave del AEP y OEP de Medicare 2026. Todo sobre los períodos de inscripción abierta: qué cambios puedes hacer, cuándo y cómo prepararte.
+- [Medicare Open Enrollment 2026: Key Dates & Steps (EN)](https://www.lopcha.com/blog/medicare-open-enrollment-2026): Key dates for Medicare AEP and OEP 2026. Everything about open enrollment periods: what changes you can make, when, and how to prepare.
+- [Medicare Supplement vs Medicare Advantage: ¿Cuál elegir? (ES)](https://www.lopcha.com/blog/medicare-supplement-vs-advantage): Diferencias entre Medicare Supplement (Medigap) y Medicare Advantage en Florida. Cuál conviene más según tu salud, presupuesto y preferencias.
+- [Medicare Supplement vs Medicare Advantage: Which is Right for You? (EN)](https://www.lopcha.com/blog/medicare-supplement-vs-advantage-en): Differences between Medicare Supplement (Medigap) and Medicare Advantage in Florida, and which fits your health, budget and preferences.
+
+### ACA / Obamacare
+- [¿Cuánto cuesta el seguro ACA en South Florida en 2026? (ES)](https://www.lopcha.com/blog/aca-costos-south-florida-2026): ¿Cuánto cuesta el seguro ACA en South Florida en 2026? Subsidios reducidos, el 'subsidy cliff' y planes asequibles en Miami-Dade y Broward.
+- [How Much Does ACA Health Insurance Cost in South Florida in 2026? (EN)](https://www.lopcha.com/blog/aca-costs-south-florida-2026): How much does ACA health insurance cost in South Florida in 2026? Subsidies, income ranges, rate increases and real costs in Miami-Dade and Broward.
+
+### Life insurance
+- [Seguro de Vida con valor en efectivo: ¿qué es y cómo funciona? (ES)](https://www.lopcha.com/blog/seguro-de-vida-valor-en-efectivo): ¿Qué es el valor en efectivo de un seguro de vida? Cómo funciona, cómo acceder a él y por qué es una herramienta financiera para tu familia.
+- [Life Insurance with Cash Value: What Is It and How Does It Work? (EN)](https://www.lopcha.com/blog/life-insurance-cash-value): What is cash value life insurance? How it works, how to access it and why it can be a powerful financial tool for your family.
+
+### For agents
+- [Cómo convertirte en Agencia Partner de Lopcha en South Florida (ES)](https://www.lopcha.com/blog/como-ser-agente-partner-lopcha): Cómo convertirte en Agencia Partner de Lopcha en South Florida: contratos con aseguradoras, overrides competitivos, capacitación y soporte.
+- [How to Become a Lopcha Partner Agent (EN)](https://www.lopcha.com/blog/become-lopcha-partner-agent): Learn how to become a Lopcha Partner Agency. Carrier contracts with Humana, UHC, Devoted and more, competitive overrides, training and support.
 
 ## Key Facts
 
