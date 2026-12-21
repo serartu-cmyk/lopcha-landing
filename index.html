@@ -274,7 +274,7 @@ svg.i{width:20px;height:20px;flex:none}
 
 /* family strip under the header, 5:1 */
 .strip{margin:0;background:var(--navy)}
-.strip img{display:block;width:100%;aspect-ratio:4.4/1;object-fit:cover;object-position:50% 62%}
+.strip img{display:block;width:100%;height:auto;aspect-ratio:4.4/1;object-fit:cover;object-position:50% 62%}
 @media(max-width:700px){.strip img{aspect-ratio:3/1;object-position:50% 55%}}
 
 
@@ -511,7 +511,7 @@ footer .legal{border-top:1px solid rgba(255,255,255,.14);padding-top:24px;font-s
         <span class="go">Ver Medicare <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a>
       <a class="tile t-aca rv-in" href="/aca"><span class="tag">Personas y familias</span><h3>Obamacare (ACA)</h3><p>Seguro médico para personas y familias, con ayuda para revisar si calificas para subsidios que bajan tu prima.</p><span class="go">Ver Obamacare <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a>
       <a class="tile t-vida rv-in" href="/vida"><span class="tag">Para los tuyos</span><h3>Seguro de vida</h3><p>Término, vida entera, universal indexado (IUL) y gastos finales, según tu etapa de vida y tu presupuesto.</p><span class="go">Ver seguro de vida <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      <a class="tile t-auto rv-in" href="#contacto"><span class="tag">Tu carro</span><h3>Seguro de auto</h3><p>Revisamos tu póliza actual y te ayudamos a buscar opciones para ti, sin costo y sin compromiso.</p><span class="go">Ver seguro de auto <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      <a class="tile t-auto rv-in" href="?seguro=auto#contacto"><span class="tag">Tu carro</span><h3>Seguro de auto</h3><p>Revisamos tu póliza actual y te ayudamos a buscar opciones para ti, sin costo y sin compromiso.</p><span class="go">Ver seguro de auto <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a>
       <a class="tile t-ind rv-in" href="#sin-aca"><span class="tag">Suplementarios</span><h3>Indemnización, dental, visión y accidentes</h3><p>Planes que pagan una cantidad fija o cubren lo que tu seguro médico no cubre.</p><span class="go">Ver opciones <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a>
     </div>
   </div>
@@ -631,7 +631,7 @@ footer .legal{border-top:1px solid rgba(255,255,255,.14);padding-top:24px;font-s
       <label>Nombre completo<input id="f-n" type="text" name="nombre" autocomplete="name" required></label>
       <label>Teléfono<input id="f-t" type="tel" name="telefono" autocomplete="tel" required></label>
       <label class="full">Email<input id="f-e" type="email" name="email" autocomplete="email" required></label>
-      <label>¿Qué te interesa?<select id="c-interes" name="interes" required><option value="" disabled selected>Selecciona…</option><option value="Medicare">Medicare</option><option value="ACA">Obamacare (ACA)</option><option value="Vida">Seguro de vida</option><option value="Indemnización hospitalaria">Indemnización hospitalaria</option><option value="No estoy seguro">No estoy seguro</option></select></label>
+      <label>¿Qué te interesa?<select id="c-interes" name="interes" required><option value="" disabled selected>Selecciona…</option><option value="Medicare">Medicare</option><option value="ACA">Obamacare (ACA)</option><option value="Vida">Seguro de vida</option><option value="Auto">Seguro de auto</option><option value="Indemnización hospitalaria">Indemnización hospitalaria</option><option value="No estoy seguro">No estoy seguro</option></select></label>
       <label>Estado donde vives<input id="f-st" type="text" name="estado" autocomplete="address-level1" required></label>
       <label class="consent full"><input type="checkbox" id="f-c" name="consentimiento" value="Sí — consentimiento de contacto otorgado" required><span>Doy mi consentimiento expreso para que Lopcha Services LLC me contacte al teléfono y correo proporcionados, incluyendo llamadas, mensajes de texto y correos que pueden ser automatizados, sobre productos y servicios de seguros. Mi consentimiento no es condición de compra y puedo revocarlo en cualquier momento. <a href="/privacidad">Política de Privacidad</a></span></label>
       <button class="solid full" type="submit" id="fSubmit">Solicitar cotización gratis</button>
@@ -653,7 +653,7 @@ footer .legal{border-top:1px solid rgba(255,255,255,.14);padding-top:24px;font-s
     <div class="legal">
       <p>No ofrecemos todos los planes disponibles en su área. Actualmente representamos más de 30 organizaciones que ofrecen productos de Medicare en su área. Comuníquese con Medicare.gov, 1-800-MEDICARE o su Programa Estatal de Asistencia sobre Seguros de Salud (SHIP) local para obtener información sobre todas sus opciones.</p>
       <p style="margin-top:10px">Lopcha Services LLC es una agencia de seguros privada, no una entidad gubernamental. No estamos afiliados ni respaldados por Medicare, CMS, el Health Insurance Marketplace® ni ninguna agencia del gobierno de los EE. UU.</p>
-      <p style="margin-top:10px">Lopcha Services LLC · Agencia de seguros con licencia · NPN 20205104 · 1963 NW 136th Ave, Sunrise, FL 33323</p>
+      <p style="margin-top:10px">Lopcha Services LLC · NPN 20205104 · 1963 NW 136th Ave, Sunrise, FL 33323</p>
       <p style="margin-top:10px">© 2026 Lopcha Services LLC. Todos los derechos reservados.</p>
     </div>
   </div>
@@ -673,7 +673,7 @@ footer .legal{border-top:1px solid rgba(255,255,255,.14);padding-top:24px;font-s
   // Desde las páginas de producto: /?seguro=medicare|aca|vida|indemnizacion#contacto
   const preselect=()=>{
     const seguro=new URLSearchParams(location.search).get('seguro');
-    const map={medicare:'Medicare',aca:'ACA',vida:'Vida',indemnizacion:'Indemnización hospitalaria'};
+    const map={medicare:'Medicare',aca:'ACA',vida:'Vida',auto:'Auto',indemnizacion:'Indemnización hospitalaria'};
     const sel=document.getElementById('c-interes');
     if(seguro&&sel&&map[seguro])sel.value=map[seguro];
   };
